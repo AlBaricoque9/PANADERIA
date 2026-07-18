@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fleca i Pastisseria Alarcón | Obrador artesano, cafetería y pastelería</title>
+  <meta name="description" content="Fleca i Pastisseria Alarcón. Pan de obrador, bollería recién horneada, pastelería artesana y zona de cafetería. Abrimos todos los días desde las 07:00.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥖</text></svg>">
+</head>
+<body>
+
+  <!-- ===================== NAVEGACIÓN ===================== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="nav__brand" href="#inicio">
+        <span class="nav__brand-mark" aria-hidden="true"></span>
+        Alarcón
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#cafeteria">Cafetería</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#contacto" class="nav__cta">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="container hero__grid">
+
+        <div class="hero__copy">
+          <p class="hero__eyebrow">Obrador artesano</p>
+          <h1 class="hero__title">Fleca i Pastisseria<br><span class="hero__title-accent">Alarcón</span></h1>
+          <p class="hero__subtitle">Pan, bollería y pastelería recién horneadas cada mañana en nuestro obrador.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#productos">Ver productos</a>
+            <a class="btn btn--ghost" href="#contacto">Dónde estamos</a>
+          </div>
+        </div>
+
+        <!-- La Baguette Locochona -->
+        <div class="hero__stage" aria-hidden="true">
+          <div class="baguette-scene">
+            <button class="baguette" id="baguette" type="button" aria-label="Baguette animada, haz clic para que rebote" tabindex="0">
+              <svg class="baguette__svg" viewBox="0 0 420 180" role="img" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#E8B26B"/>
+                    <stop offset="0.45" stop-color="#D18F45"/>
+                    <stop offset="1" stop-color="#A9662B"/>
+                  </linearGradient>
+                  <linearGradient id="cut" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#F7E3BC"/>
+                    <stop offset="1" stop-color="#E0B978"/>
+                  </linearGradient>
+                </defs>
+                <!-- cuerpo de la barra -->
+                <g transform="rotate(-18 210 90)">
+                  <ellipse cx="210" cy="90" rx="185" ry="52" fill="url(#crust)"/>
+                  <!-- puntas -->
+                  <ellipse cx="34" cy="90" rx="22" ry="30" fill="#A9662B"/>
+                  <ellipse cx="386" cy="90" rx="22" ry="30" fill="#A9662B"/>
+                  <!-- greñas (cortes) -->
+                  <path d="M105 62 q30 -14 52 4 q-26 14 -52 -4Z" fill="url(#cut)"/>
+                  <path d="M170 56 q30 -14 52 4 q-26 14 -52 -4Z" fill="url(#cut)"/>
+                  <path d="M235 58 q30 -14 52 4 q-26 14 -52 -4Z" fill="url(#cut)"/>
+                  <path d="M296 66 q26 -12 44 4 q-22 12 -44 -4Z" fill="url(#cut)"/>
+                  <!-- brillo -->
+                  <ellipse cx="180" cy="58" rx="90" ry="12" fill="#F2CE93" opacity="0.55"/>
+                </g>
+              </svg>
+            </button>
+            <div class="baguette-shadow"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE NOSOTROS ===================== -->
+    <section class="about section" id="nosotros">
+      <div class="container about__grid">
+        <div class="about__images reveal">
+          <!-- TODO: sustituir por fotos reales del obrador -->
+          <img class="about__img about__img--main" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=75" alt="Barras de pan artesano recién horneadas" loading="lazy">
+          <img class="about__img about__img--offset" src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=640&q=75" alt="Hogaza de pan de masa madre" loading="lazy">
+        </div>
+        <div class="about__copy reveal">
+          <h2 class="section-title">Sobre nosotros</h2>
+          <p>Somos un obrador de barrio de toda la vida. Cada madrugada encendemos los hornos para que el pan llegue al mostrador todavía caliente, con la corteza crujiente y la miga tierna.</p>
+          <p>Trabajamos con masa madre, fermentaciones lentas y materias primas de proximidad. Panadería, bollería y pastelería hechas a mano, sin prisas y sin atajos.</p>
+          <p class="about__signature">La familia Alarcón</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CAFETERÍA ===================== -->
+    <section class="cafe section" id="cafeteria">
+      <div class="container cafe__grid">
+        <div class="cafe__copy reveal">
+          <h2 class="section-title section-title--light">La cafetería</h2>
+          <p>Nuestra zona de degustación es el sitio perfecto para desayunar o merendar: café de especialidad, zumos naturales y todo lo que sale del horno, servido en la mesa.</p>
+          <p class="cafe__menus-label">Consulta nuestra carta:</p>
+          <div class="cafe__langs" role="group" aria-label="Carta en varios idiomas">
+            <!-- TODO: añadir los PDF reales en la carpeta /menus -->
+            <a class="lang-pill" href="menus/carta-es.pdf">Español</a>
+            <a class="lang-pill" href="menus/carta-ca.pdf">Català</a>
+            <a class="lang-pill" href="menus/carta-en.pdf">English</a>
+            <a class="lang-pill" href="menus/carta-fr.pdf">Français</a>
+          </div>
+        </div>
+        <figure class="cafe__figure reveal">
+          <!-- TODO: sustituir por una foto real de la cafetería -->
+          <img class="cafe__img" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=75" alt="Taza de café con leche recién servida" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== PRODUCTOS ===================== -->
+    <section class="products section" id="productos">
+      <div class="container">
+        <h2 class="section-title reveal">Nuestros productos</h2>
+        <p class="products__intro reveal">Tres familias, un mismo horno. Esto es lo que encontrarás cada día en el mostrador.</p>
+
+        <div class="products__grid">
+          <article class="product-card product-card--tall reveal">
+            <!-- TODO: sustituir por fotos reales de producto -->
+            <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=900&q=75" alt="Panes artesanos variados" loading="lazy">
+            <div class="product-card__body">
+              <h3>Panadería</h3>
+              <p>Barra de masa madre, payés, chapata, integrales y panes de temporada.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=75" alt="Croissants recién horneados" loading="lazy">
+            <div class="product-card__body">
+              <h3>Bollería</h3>
+              <p>Croissants de mantequilla, ensaimadas, napolitanas y caracolas.</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=75" alt="Pastel de chocolate artesano" loading="lazy">
+            <div class="product-card__body">
+              <h3>Pastelería</h3>
+              <p>Tartas por encargo, pasteles individuales y dulces de obrador.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="products__allergens reveal">
+          ¿Alguna intolerancia?
+          <!-- TODO: añadir el PDF real en /docs -->
+          <a class="allergens-link" href="docs/tabla-alergenos.pdf">Consulta la tabla de alérgenos</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== LOCALIZACIÓN Y CONTACTO ===================== -->
+    <section class="contact section" id="contacto">
+      <div class="container">
+        <h2 class="section-title reveal">Localización y contacto</h2>
+
+        <div class="contact__grid">
+          <article class="contact-card reveal">
+            <h3 class="contact-card__title">Tienda</h3>
+            <dl class="contact-card__list">
+              <div>
+                <dt>Horarios</dt>
+                <dd>Domingo y lunes: 07:00 a 14:00</dd>
+                <dd>Martes a sábado: 07:00 a 20:00</dd>
+              </div>
+              <div>
+                <dt>Dirección</dt>
+                <dd class="placeholder">[Insertar dirección de la tienda aquí]</dd>
+              </div>
+              <div>
+                <dt>Teléfono</dt>
+                <dd class="placeholder">[Insertar teléfono aquí]</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="contact-card reveal">
+            <h3 class="contact-card__title">Obrador</h3>
+            <dl class="contact-card__list">
+              <div>
+                <dt>Horarios</dt>
+                <dd class="placeholder">[Insertar horarios del obrador aquí]</dd>
+              </div>
+              <div>
+                <dt>Dirección</dt>
+                <dd class="placeholder">[Insertar dirección del obrador aquí]</dd>
+              </div>
+              <div>
+                <dt>Teléfono</dt>
+                <dd class="placeholder">[Insertar teléfono aquí]</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__brand">Fleca i Pastisseria Alarcón</p>
+      <ul class="footer__nav">
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#cafeteria">Cafetería</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <p class="footer__copy">&copy; <span id="year"></span> Fleca i Pastisseria Alarcón. Pan de verdad, hecho a mano.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
